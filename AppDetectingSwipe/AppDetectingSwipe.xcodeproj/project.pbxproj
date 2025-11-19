@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ACB0D65F2ECD3D47002794FB /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D65E2ECD3D47002794FB /* AppDelegate.m */; };
+		ACB0D6622ECD3D47002794FB /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D6612ECD3D47002794FB /* SceneDelegate.m */; };
+		ACB0D6652ECD3D47002794FB /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D6642ECD3D47002794FB /* ViewController.m */; };
+		ACB0D6682ECD3D47002794FB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ACB0D6662ECD3D47002794FB /* Main.storyboard */; };
+		ACB0D66A2ECD3D49002794FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ACB0D6692ECD3D49002794FB /* Assets.xcassets */; };
+		ACB0D66D2ECD3D49002794FB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ACB0D66B2ECD3D49002794FB /* LaunchScreen.storyboard */; };
+		ACB0D6702ECD3D49002794FB /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D66F2ECD3D49002794FB /* main.m */; };
+		ACB0D67A2ECD3D49002794FB /* AppDetectingSwipeTests.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D6792ECD3D49002794FB /* AppDetectingSwipeTests.m */; };
+		ACB0D6842ECD3D49002794FB /* AppDetectingSwipeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D6832ECD3D49002794FB /* AppDetectingSwipeUITests.m */; };
+		ACB0D6862ECD3D49002794FB /* AppDetectingSwipeUITestsLaunchTests.m in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D6852ECD3D49002794FB /* AppDetectingSwipeUITestsLaunchTests.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ACB0D6762ECD3D49002794FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ACB0D6522ECD3D46002794FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACB0D6592ECD3D46002794FB;
+			remoteInfo = AppDetectingSwipe;
+		};
+		ACB0D6802ECD3D49002794FB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ACB0D6522ECD3D46002794FB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ACB0D6592ECD3D46002794FB;
+			remoteInfo = AppDetectingSwipe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ACB0D65A2ECD3D46002794FB /* AppDetectingSwipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppDetectingSwipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACB0D65D2ECD3D47002794FB /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		ACB0D65E2ECD3D47002794FB /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		ACB0D6602ECD3D47002794FB /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		ACB0D6612ECD3D47002794FB /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		ACB0D6632ECD3D47002794FB /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		ACB0D6642ECD3D47002794FB /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		ACB0D6672ECD3D47002794FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		ACB0D6692ECD3D49002794FB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ACB0D66C2ECD3D49002794FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		ACB0D66E2ECD3D49002794FB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		ACB0D66F2ECD3D49002794FB /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		ACB0D6752ECD3D49002794FB /* AppDetectingSwipeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppDetectingSwipeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACB0D6792ECD3D49002794FB /* AppDetectingSwipeTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDetectingSwipeTests.m; sourceTree = "<group>"; };
+		ACB0D67F2ECD3D49002794FB /* AppDetectingSwipeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppDetectingSwipeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		ACB0D6832ECD3D49002794FB /* AppDetectingSwipeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDetectingSwipeUITests.m; sourceTree = "<group>"; };
+		ACB0D6852ECD3D49002794FB /* AppDetectingSwipeUITestsLaunchTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDetectingSwipeUITestsLaunchTests.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ACB0D6572ECD3D46002794FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D6722ECD3D49002794FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D67C2ECD3D49002794FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ACB0D6512ECD3D46002794FB = {
+			isa = PBXGroup;
+			children = (
+				ACB0D65C2ECD3D47002794FB /* AppDetectingSwipe */,
+				ACB0D6782ECD3D49002794FB /* AppDetectingSwipeTests */,
+				ACB0D6822ECD3D49002794FB /* AppDetectingSwipeUITests */,
+				ACB0D65B2ECD3D46002794FB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ACB0D65B2ECD3D46002794FB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ACB0D65A2ECD3D46002794FB /* AppDetectingSwipe.app */,
+				ACB0D6752ECD3D49002794FB /* AppDetectingSwipeTests.xctest */,
+				ACB0D67F2ECD3D49002794FB /* AppDetectingSwipeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ACB0D65C2ECD3D47002794FB /* AppDetectingSwipe */ = {
+			isa = PBXGroup;
+			children = (
+				ACB0D65D2ECD3D47002794FB /* AppDelegate.h */,
+				ACB0D65E2ECD3D47002794FB /* AppDelegate.m */,
+				ACB0D6602ECD3D47002794FB /* SceneDelegate.h */,
+				ACB0D6612ECD3D47002794FB /* SceneDelegate.m */,
+				ACB0D6632ECD3D47002794FB /* ViewController.h */,
+				ACB0D6642ECD3D47002794FB /* ViewController.m */,
+				ACB0D6662ECD3D47002794FB /* Main.storyboard */,
+				ACB0D6692ECD3D49002794FB /* Assets.xcassets */,
+				ACB0D66B2ECD3D49002794FB /* LaunchScreen.storyboard */,
+				ACB0D66E2ECD3D49002794FB /* Info.plist */,
+				ACB0D66F2ECD3D49002794FB /* main.m */,
+			);
+			path = AppDetectingSwipe;
+			sourceTree = "<group>";
+		};
+		ACB0D6782ECD3D49002794FB /* AppDetectingSwipeTests */ = {
+			isa = PBXGroup;
+			children = (
+				ACB0D6792ECD3D49002794FB /* AppDetectingSwipeTests.m */,
+			);
+			path = AppDetectingSwipeTests;
+			sourceTree = "<group>";
+		};
+		ACB0D6822ECD3D49002794FB /* AppDetectingSwipeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				ACB0D6832ECD3D49002794FB /* AppDetectingSwipeUITests.m */,
+				ACB0D6852ECD3D49002794FB /* AppDetectingSwipeUITestsLaunchTests.m */,
+			);
+			path = AppDetectingSwipeUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ACB0D6592ECD3D46002794FB /* AppDetectingSwipe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACB0D6892ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipe" */;
+			buildPhases = (
+				ACB0D6562ECD3D46002794FB /* Sources */,
+				ACB0D6572ECD3D46002794FB /* Frameworks */,
+				ACB0D6582ECD3D46002794FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AppDetectingSwipe;
+			productName = AppDetectingSwipe;
+			productReference = ACB0D65A2ECD3D46002794FB /* AppDetectingSwipe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ACB0D6742ECD3D49002794FB /* AppDetectingSwipeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACB0D68C2ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipeTests" */;
+			buildPhases = (
+				ACB0D6712ECD3D49002794FB /* Sources */,
+				ACB0D6722ECD3D49002794FB /* Frameworks */,
+				ACB0D6732ECD3D49002794FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACB0D6772ECD3D49002794FB /* PBXTargetDependency */,
+			);
+			name = AppDetectingSwipeTests;
+			productName = AppDetectingSwipeTests;
+			productReference = ACB0D6752ECD3D49002794FB /* AppDetectingSwipeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		ACB0D67E2ECD3D49002794FB /* AppDetectingSwipeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACB0D68F2ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipeUITests" */;
+			buildPhases = (
+				ACB0D67B2ECD3D49002794FB /* Sources */,
+				ACB0D67C2ECD3D49002794FB /* Frameworks */,
+				ACB0D67D2ECD3D49002794FB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ACB0D6812ECD3D49002794FB /* PBXTargetDependency */,
+			);
+			name = AppDetectingSwipeUITests;
+			productName = AppDetectingSwipeUITests;
+			productReference = ACB0D67F2ECD3D49002794FB /* AppDetectingSwipeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ACB0D6522ECD3D46002794FB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					ACB0D6592ECD3D46002794FB = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					ACB0D6742ECD3D49002794FB = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = ACB0D6592ECD3D46002794FB;
+					};
+					ACB0D67E2ECD3D49002794FB = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = ACB0D6592ECD3D46002794FB;
+					};
+				};
+			};
+			buildConfigurationList = ACB0D6552ECD3D46002794FB /* Build configuration list for PBXProject "AppDetectingSwipe" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ACB0D6512ECD3D46002794FB;
+			productRefGroup = ACB0D65B2ECD3D46002794FB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ACB0D6592ECD3D46002794FB /* AppDetectingSwipe */,
+				ACB0D6742ECD3D49002794FB /* AppDetectingSwipeTests */,
+				ACB0D67E2ECD3D49002794FB /* AppDetectingSwipeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ACB0D6582ECD3D46002794FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACB0D66D2ECD3D49002794FB /* LaunchScreen.storyboard in Resources */,
+				ACB0D66A2ECD3D49002794FB /* Assets.xcassets in Resources */,
+				ACB0D6682ECD3D47002794FB /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D6732ECD3D49002794FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D67D2ECD3D49002794FB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ACB0D6562ECD3D46002794FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACB0D6652ECD3D47002794FB /* ViewController.m in Sources */,
+				ACB0D65F2ECD3D47002794FB /* AppDelegate.m in Sources */,
+				ACB0D6702ECD3D49002794FB /* main.m in Sources */,
+				ACB0D6622ECD3D47002794FB /* SceneDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D6712ECD3D49002794FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACB0D67A2ECD3D49002794FB /* AppDetectingSwipeTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACB0D67B2ECD3D49002794FB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ACB0D6842ECD3D49002794FB /* AppDetectingSwipeUITests.m in Sources */,
+				ACB0D6862ECD3D49002794FB /* AppDetectingSwipeUITestsLaunchTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ACB0D6772ECD3D49002794FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACB0D6592ECD3D46002794FB /* AppDetectingSwipe */;
+			targetProxy = ACB0D6762ECD3D49002794FB /* PBXContainerItemProxy */;
+		};
+		ACB0D6812ECD3D49002794FB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ACB0D6592ECD3D46002794FB /* AppDetectingSwipe */;
+			targetProxy = ACB0D6802ECD3D49002794FB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		ACB0D6662ECD3D47002794FB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				ACB0D6672ECD3D47002794FB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		ACB0D66B2ECD3D49002794FB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				ACB0D66C2ECD3D49002794FB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		ACB0D6872ECD3D49002794FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		ACB0D6882ECD3D49002794FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ACB0D68A2ECD3D49002794FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppDetectingSwipe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		ACB0D68B2ECD3D49002794FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppDetectingSwipe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipe;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ACB0D68D2ECD3D49002794FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppDetectingSwipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AppDetectingSwipe";
+			};
+			name = Debug;
+		};
+		ACB0D68E2ECD3D49002794FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AppDetectingSwipe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AppDetectingSwipe";
+			};
+			name = Release;
+		};
+		ACB0D6902ECD3D49002794FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AppDetectingSwipe;
+			};
+			name = Debug;
+		};
+		ACB0D6912ECD3D49002794FB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = none.AppDetectingSwipeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AppDetectingSwipe;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ACB0D6552ECD3D46002794FB /* Build configuration list for PBXProject "AppDetectingSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACB0D6872ECD3D49002794FB /* Debug */,
+				ACB0D6882ECD3D49002794FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACB0D6892ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACB0D68A2ECD3D49002794FB /* Debug */,
+				ACB0D68B2ECD3D49002794FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACB0D68C2ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACB0D68D2ECD3D49002794FB /* Debug */,
+				ACB0D68E2ECD3D49002794FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACB0D68F2ECD3D49002794FB /* Build configuration list for PBXNativeTarget "AppDetectingSwipeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACB0D6902ECD3D49002794FB /* Debug */,
+				ACB0D6912ECD3D49002794FB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ACB0D6522ECD3D46002794FB /* Project object */;
+}
